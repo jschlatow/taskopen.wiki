@@ -1,1 +1,1 @@
-**Archlinux User Repository (AUR)**: taskopen
+**Archlinux User Repository (AUR)**: [taskopen](https://aur.archlinux.org/packages/taskopen/)
