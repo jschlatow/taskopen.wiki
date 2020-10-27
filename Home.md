@@ -1,1 +1,1 @@
-Welcome to the taskopen wiki!
+Currently, this wiki only contains the [[documentation of the 2.0 rewrite|2.0]].
