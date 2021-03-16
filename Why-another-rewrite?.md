@@ -8,6 +8,6 @@
 # Goals
 
 * Develop a clear [[command line interface|CLI]] and [[configuration|Configuration]] that allows easy customisation.
-* Switch to python.
+* Switch to Python or other easy-to-read language.
 * Follow a modular structure for the implementation.
 * Enable new [[use cases|Envisioned use cases]].
