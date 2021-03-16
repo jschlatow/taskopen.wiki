@@ -81,7 +81,7 @@ Filter control:
 | `-D`                         | `--include=delete` or `delete` |
 | `-r`                         | `--include=raw` or `raw`     |
 | `-m 'regex'`                 | `/regex/`                    |
-| `--type 'regex'`             | `-f "file $FILE | perl -ne 'if($_ !~ m/regex/){exit 1}'"` |
+| `--type 'regex'`             | `-f "file $FILE \| perl -ne 'if($_ !~ m/regex/){exit 1}'"` |
 | `-s key1+,key2-`             | `-s key1+,key2-`             |
 | `-e`                         | `-x 'vim $FILE'`             |
 | `-x 'cmd'`                   | `-x 'cmd'`                   |
