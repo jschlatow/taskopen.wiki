@@ -49,6 +49,7 @@ Config overrides:
 * `-x/--execute cmd`: Overrides the command executed by taskopen for every action.
 * `-f/--filter-command cmd`: Overrides filter command for every action.
 * `-i/--inline-command cmd`: Overrides inline command for every action.
+* `--args arguments`: Allows definition of arguments that will be available as `$ARGS` in taskopen actions.
 
 Includes/excludes:
 

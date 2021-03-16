@@ -60,7 +60,7 @@ It is defined by four parameters: _type_, _filter_, _command_ and _modes_.
 The _type_ specifies for what task attribute the action is defined.
 The _filter_ defines the regular expression(s) used for determining valid annotations/attributes.
 The _command_ determines the command line that implements the actual action.
-The following placeholders for defining the command line:
+The following placeholders for defining the command line exist:
 
 * `$ANNOTATION`: the undecoded (raw) annotation text
 * `$LABEL`: the label part of the annotation text
@@ -69,6 +69,7 @@ The following placeholders for defining the command line:
 * `$ID`: the running ID of the task
 * `$LAST_MATCH`: the last sub-pattern of the regular expression used for filtering
 * `$TASK_*`: any task attribute (e.g. `$TASK_PROJECT`) or UDA
+* `$ARGS`: user-defined arguments specified on the taskopen command line
 
 The _modes_ of an action is a list of valid modes in which the action is applicable (see next section).
 Optionally (for extensibility), a _filter command_ could be specified to implement additional filters such as file type checking.
