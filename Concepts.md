@@ -72,13 +72,13 @@ The following placeholders for defining the command line:
 
 The _modes_ of an action is a list of valid modes in which the action is applicable (see next section).
 Optionally (for extensibility), a _filter command_ could be specified to implement additional filters such as file type checking.
+Furthermore, an _inline command_ can be defined to execute a particular command for every actionable annotation and display its output interleaved with the list of actionable annotations.
 
 ## Modes
 
 The former version of taskopen already implemented multiple operation modes.
 In _normal mode_, taskopen shows a list of actionable annotations and executes the first matching action for the annotation selected by the user.
-In _inline mode_ (`taskopen -i`), taskopen performs the first matching action on every annotation and shows the output interleaved with the list of annotations.
-In _batch mode_ (`taskopen -b`), every action is executed but without showing the outputs as in inline mode.
+In _batch mode_ (`taskopen -b`), taskopen performs the first matching action on every actionable annotation.
 
 Taskopen 2.0 introduces an additional _any mode_ similar to normal mode that presents the user with all matching actions to choose from instead of only the first matching action.
 
