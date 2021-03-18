@@ -35,6 +35,8 @@ Moreover, it requires manual token iteration which can be inconvenient.
 A promision alternative is [cligen], which is non-standard but actively maintained.
 Cligen supports all necessary features and comes with a very clean API as it infers the command line arguments from proc signatures.
 
+On a second thought, some concepts of taskopen (such as a default subcommand and alias commands) might not be trivial to implement with [cligen].
+
 [parseopt]: https://nim-lang.org/docs/parseopt.html
 [cligen]: https://github.com/c-blake/cligen
 

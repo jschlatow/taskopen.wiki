@@ -56,8 +56,8 @@ In contrast to annotation filtering, a single regular expression is sufficient.
 ## Actions
 
 An action defines what taskopen shall do with the filtered annotations/attributes.
-It is defined by four parameters: _type_, _filter_, _command_ and _modes_.
-The _type_ specifies for what task attribute the action is defined.
+It is defined by four parameters: _target, _filter_, _command_ and _modes_.
+The _target specifies for what task attribute the action is defined.
 The _filter_ defines the regular expression(s) used for determining valid annotations/attributes.
 The _command_ determines the command line that implements the actual action.
 The following placeholders for defining the command line exist:

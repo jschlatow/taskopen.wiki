@@ -53,12 +53,16 @@ Config overrides:
 
 Includes/excludes:
 
-* `--include action1,action2`: Only consider the listed actions.
+* `--include action1,action2`: Only consider the listed actions. Also determines their priority.
 * `--exclude action1,action2`: Consider all but the listed actions.
 
 Filter control:
 
 * `-A/--All`: Query all tasks, including completed and deleted tasks.
+
+A special case for `--config` is when the config file does not exist.
+Taskopen will ask the user whether the config file shall be created.
+When creating the config file, taskopen uses all options passed before the `--config` option as defaults.
 
 ## Migration
 

@@ -40,14 +40,14 @@ Note, that the config file can be used to specify defaults for any command line 
 ## Section: Actions
 
 This section specifies the actions as described in [[Concepts]].
-An action consists of a name, a regex, a type, a command, valid modes and, optionally, a filter command and an inline command.
+An action consists of a name, a regex, a target, a command, valid modes and, optionally, a filter command and an inline command.
 
 In order to specify these attributes for different actions, taskopen 2.0 uses `.` in the config keys as separators.
 The first part then defines the name of the action, e.g. `name.attribute = value`.
 The default values are listed below.
 
 ```
-<name>.type = annotation
+<name>.target = annotations
 <name>.regex = ".*"
 <name>.labelregex = ".*"
 <name>.command = ""
@@ -77,19 +77,17 @@ delete.filtercommand = "test ! -e $FILE"
 ```
 
 
+Note, that taskopen is sensitive to the order in which the actions are specified.
+This order determines the priority with which taskopen tries to apply the actions.
+This priority can be changed by using the `--include` option.
+
+
 ## Section: CLI
 
 This section can be used to define additional subcommands for the command line interface of taskopen.
 It also allows the definition action groups that simplify referencing multiple actions in the `--include` and `--exclude` options (cf. [[CLI]]).
 
-As an example, we can specify subcommands for making the edit and delete actions defined above easily accessible via `taskopen edit [filter]` and `taskopen delete [filter]`.
-
-```
-[CLI]
-command.edit = edit
-command.delete = delete
-```
-A more general but harder to implement concept would be to allow aliases of entire command lines for specifying subcommands , e.g.:
+As an example, we can specify subcommands as aliases for simple access to the edit and delete actions via `taskopen edit [filter]` and `taskopen delete [filter]`.
 
 ```
 [CLI]
@@ -105,6 +103,13 @@ group.cleanup = "edit,delete"
 ```
 
 By doing this, we can type `taskopen --include=cleanup` instead of `taskopen --include=edit,delete`.
+
+Moreover, the default subcommand can be changed:
+
+```
+[CLI]
+default = any
+```
 
 
 ## Environment variables
