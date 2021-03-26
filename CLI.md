@@ -38,7 +38,8 @@ Options of taskopen are subdivided into four categories: output control, config 
 
 Output control:
 
-* `-v/--verbose`: Prints the command line to be executed by taskopen.
+* `-v/--verbose`: Prints additional info messages (e.g. the command line to be executed by taskopen).
+* `--debug`: Prints debug messages (includes `-v`).
 * `-h/--help`: Prints help message.
 
 Config overrides:

@@ -21,12 +21,11 @@ The following keys are available in this section and where already present in th
 
 ```
 [General]
-editor = vim
+EDITOR = vim
 path_ext = /usr/share/taskopen/scripts
 taskbin = task
 no_annotation_hook = addnote
 task_attributes = priority,project,tags,description
-debug = 1
 ```
 
 Note, that the config file can be used to specify defaults for any command line option of taskopen, e.g.:
@@ -35,6 +34,7 @@ Note, that the config file can be used to specify defaults for any command line 
 [General]
 --sort = "urgency-,label+,annot+"
 --active-tasks = "status.is:pending"
+--debug = 0
 ```
 
 ## Section: Actions
@@ -111,14 +111,14 @@ Moreover, the default subcommand can be changed:
 default = any
 ```
 
+Note, that aliases can be used as default subcommand.
+Yet, any `--config` within an aliases that is used as a default will be ignored.
 
 ## Environment variables
 
 As earlier versions, Taskopen 2.0 evaluates the following environment variables to determine default settings for some config keys.
 
 * `$TASKOPENRC`: Overrides the default location (`$HOME/.taskopenrc`) of the config file.
-* `$VISUAL`: If present, determines the default editor.
-* `$EDITOR`: If present and `$VISUAL` is not present, determines the default editor.
 
 ## Migration
 
@@ -127,10 +127,10 @@ Note, that the general settings only need to be converted into lower case.
 
 | Taskopen 1.x config variable | Taskopen 2.0 config variable |
 | :--------------------------- | :----------------------------|
-| `EDITOR`                     | `editor`                     |
+| `EDITOR`                     | `EDITOR`                     |
 | `TASK_BIN`                   | `task_bin`                   |
 | `PATH_EXT`                   | `path_ext`                   |
-| `DEBUG`                      | `debug`                      |
+| `DEBUG`                      | `--debug`                    |
 | `NO_ANNOTATION_HOOK`         | `no_annotation_hook`         |
 | `TASK_ATTRIBUTES`            | `task_attributes`            |
 | `DEFAULT_FILTER`             | `--active-tasks`             |
